@@ -1,0 +1,105 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BoardGameHub.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BoardGameHub.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\gallery.html",
+      "PackagePath": "staticwebassets\\gallery.html"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\Carcassonne_1.webp",
+      "PackagePath": "staticwebassets\\images\\Carcassonne_1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\Carcassonne_2.webp",
+      "PackagePath": "staticwebassets\\images\\Carcassonne_2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\catan_1.webp",
+      "PackagePath": "staticwebassets\\images\\catan_1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\catan_2.webp",
+      "PackagePath": "staticwebassets\\images\\catan_2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\dune_imperium_1.webp",
+      "PackagePath": "staticwebassets\\images\\dune_imperium_1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\dune_imperium_2.webp",
+      "PackagePath": "staticwebassets\\images\\dune_imperium_2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\hero_image.png",
+      "PackagePath": "staticwebassets\\images\\hero_image.png"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\horo2.png",
+      "PackagePath": "staticwebassets\\images\\horo2.png"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\slay_the_spire_1.webp",
+      "PackagePath": "staticwebassets\\images\\slay_the_spire_1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\images\\slay_the_spire_2.webp",
+      "PackagePath": "staticwebassets\\images\\slay_the_spire_2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\js\\auth.js",
+      "PackagePath": "staticwebassets\\js\\auth.js"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\js\\gallery.js",
+      "PackagePath": "staticwebassets\\js\\gallery.js"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\js\\tracker.js",
+      "PackagePath": "staticwebassets\\js\\tracker.js"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\login.html",
+      "PackagePath": "staticwebassets\\login.html"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\register.html",
+      "PackagePath": "staticwebassets\\register.html"
+    },
+    {
+      "Id": "C:\\Users\\ppkuz\\Desktop\\client-server csharp\\server\\BoardGameHub\\wwwroot\\tracker.html",
+      "PackagePath": "staticwebassets\\tracker.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BoardGameHub.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BoardGameHub.props",
+      "PackagePath": "build\\BoardGameHub.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BoardGameHub.props",
+      "PackagePath": "buildMultiTargeting\\BoardGameHub.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BoardGameHub.props",
+      "PackagePath": "buildTransitive\\BoardGameHub.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
